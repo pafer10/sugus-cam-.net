@@ -1,0 +1,362 @@
+{
+  "Version": 1,
+  "Hash": "LaeJPOz8TvlWTGvCE9WXn20z3xE3U01u59QuzSVNUnw=",
+  "Source": "SugusCam.Web",
+  "BasePath": "_content/SugusCam.Web",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "SugusCam.Web\\wwwroot",
+      "Source": "SugusCam.Web",
+      "ContentRoot": "C:\\Users\\paula\\Desktop\\raspy-projects\\SugusCam.Web\\wwwroot\\",
+      "BasePath": "_content/SugusCam.Web",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\paula\\Desktop\\raspy-projects\\SugusCam.Web\\obj\\Debug\\net9.0\\compressed\\l6c9wbujnf-9el1p7z2tm.gz",
+      "SourceId": "SugusCam.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\paula\\Desktop\\raspy-projects\\SugusCam.Web\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/SugusCam.Web",
+      "RelativePath": "index#[.{fingerprint=9el1p7z2tm}]?.html.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\paula\\Desktop\\raspy-projects\\SugusCam.Web\\wwwroot\\index.html",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "r7kvers9ml",
+      "Integrity": "F5Jcaq/Xsfo9NSjzq3XP5rg9dV3Tc/IMhc9ICn+y3TM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\paula\\Desktop\\raspy-projects\\SugusCam.Web\\wwwroot\\index.html"
+    },
+    {
+      "Identity": "C:\\Users\\paula\\Desktop\\raspy-projects\\SugusCam.Web\\wwwroot\\index.html",
+      "SourceId": "SugusCam.Web",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\paula\\Desktop\\raspy-projects\\SugusCam.Web\\wwwroot\\",
+      "BasePath": "_content/SugusCam.Web",
+      "RelativePath": "index#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "9el1p7z2tm",
+      "Integrity": "b/hy7WWJKEWQ1OMKDClEqqoR3SfLGy+GPOvUWL1JNuw=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "index.9el1p7z2tm.html",
+      "AssetFile": "C:\\Users\\paula\\Desktop\\raspy-projects\\SugusCam.Web\\obj\\Debug\\net9.0\\compressed\\l6c9wbujnf-9el1p7z2tm.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.002145922747"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "465"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"F5Jcaq/Xsfo9NSjzq3XP5rg9dV3Tc/IMhc9ICn+y3TM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 23 Nov 2025 21:57:42 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"b/hy7WWJKEWQ1OMKDClEqqoR3SfLGy+GPOvUWL1JNuw=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "9el1p7z2tm"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-b/hy7WWJKEWQ1OMKDClEqqoR3SfLGy+GPOvUWL1JNuw="
+        }
+      ]
+    },
+    {
+      "Route": "index.9el1p7z2tm.html",
+      "AssetFile": "C:\\Users\\paula\\Desktop\\raspy-projects\\SugusCam.Web\\wwwroot\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "863"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"b/hy7WWJKEWQ1OMKDClEqqoR3SfLGy+GPOvUWL1JNuw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 23 Nov 2025 21:57:42 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "9el1p7z2tm"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-b/hy7WWJKEWQ1OMKDClEqqoR3SfLGy+GPOvUWL1JNuw="
+        }
+      ]
+    },
+    {
+      "Route": "index.9el1p7z2tm.html.gz",
+      "AssetFile": "C:\\Users\\paula\\Desktop\\raspy-projects\\SugusCam.Web\\obj\\Debug\\net9.0\\compressed\\l6c9wbujnf-9el1p7z2tm.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "465"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"F5Jcaq/Xsfo9NSjzq3XP5rg9dV3Tc/IMhc9ICn+y3TM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 23 Nov 2025 21:57:42 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "9el1p7z2tm"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-F5Jcaq/Xsfo9NSjzq3XP5rg9dV3Tc/IMhc9ICn+y3TM="
+        }
+      ]
+    },
+    {
+      "Route": "index.html",
+      "AssetFile": "C:\\Users\\paula\\Desktop\\raspy-projects\\SugusCam.Web\\obj\\Debug\\net9.0\\compressed\\l6c9wbujnf-9el1p7z2tm.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.002145922747"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "465"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"F5Jcaq/Xsfo9NSjzq3XP5rg9dV3Tc/IMhc9ICn+y3TM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 23 Nov 2025 21:57:42 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"b/hy7WWJKEWQ1OMKDClEqqoR3SfLGy+GPOvUWL1JNuw=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-b/hy7WWJKEWQ1OMKDClEqqoR3SfLGy+GPOvUWL1JNuw="
+        }
+      ]
+    },
+    {
+      "Route": "index.html",
+      "AssetFile": "C:\\Users\\paula\\Desktop\\raspy-projects\\SugusCam.Web\\wwwroot\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "863"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"b/hy7WWJKEWQ1OMKDClEqqoR3SfLGy+GPOvUWL1JNuw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 23 Nov 2025 21:57:42 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-b/hy7WWJKEWQ1OMKDClEqqoR3SfLGy+GPOvUWL1JNuw="
+        }
+      ]
+    },
+    {
+      "Route": "index.html.gz",
+      "AssetFile": "C:\\Users\\paula\\Desktop\\raspy-projects\\SugusCam.Web\\obj\\Debug\\net9.0\\compressed\\l6c9wbujnf-9el1p7z2tm.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "465"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"F5Jcaq/Xsfo9NSjzq3XP5rg9dV3Tc/IMhc9ICn+y3TM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sun, 23 Nov 2025 21:57:42 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-F5Jcaq/Xsfo9NSjzq3XP5rg9dV3Tc/IMhc9ICn+y3TM="
+        }
+      ]
+    }
+  ]
+}

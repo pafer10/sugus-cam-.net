@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\paula\\Desktop\\raspy-projects\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8649320A-8996-44C0-BBE0-F53C25AD742F}|SugusCam.Web\\SugusCam.Web.csproj|c:\\users\\paula\\desktop\\raspy-projects\\suguscam.web\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8649320A-8996-44C0-BBE0-F53C25AD742F}|SugusCam.Web\\SugusCam.Web.csproj|solutionrelative:suguscam.web\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8649320A-8996-44C0-BBE0-F53C25AD742F}|SugusCam.Web\\SugusCam.Web.csproj|c:\\users\\paula\\desktop\\raspy-projects\\suguscam.web\\suguscam.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8649320A-8996-44C0-BBE0-F53C25AD742F}|SugusCam.Web\\SugusCam.Web.csproj|solutionrelative:suguscam.web\\suguscam.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8649320A-8996-44C0-BBE0-F53C25AD742F}|SugusCam.Web\\SugusCam.Web.csproj|c:\\users\\paula\\desktop\\raspy-projects\\suguscam.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8649320A-8996-44C0-BBE0-F53C25AD742F}|SugusCam.Web\\SugusCam.Web.csproj|solutionrelative:suguscam.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{665F93FE-3DF2-4687-96FB-F1D4195D2180}|SugusCam.Api\\SugusCam.Api.csproj|c:\\users\\paula\\desktop\\raspy-projects\\suguscam.api\\controllers\\suguscamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{665F93FE-3DF2-4687-96FB-F1D4195D2180}|SugusCam.Api\\SugusCam.Api.csproj|solutionrelative:suguscam.api\\controllers\\suguscamcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{665F93FE-3DF2-4687-96FB-F1D4195D2180}|SugusCam.Api\\SugusCam.Api.csproj|c:\\users\\paula\\desktop\\raspy-projects\\suguscam.api\\queries\\getlatestframe\\getlatestqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{665F93FE-3DF2-4687-96FB-F1D4195D2180}|SugusCam.Api\\SugusCam.Api.csproj|solutionrelative:suguscam.api\\queries\\getlatestframe\\getlatestqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{665F93FE-3DF2-4687-96FB-F1D4195D2180}|SugusCam.Api\\SugusCam.Api.csproj|c:\\users\\paula\\desktop\\raspy-projects\\suguscam.api\\commands\\uploadframe\\uploadframecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{665F93FE-3DF2-4687-96FB-F1D4195D2180}|SugusCam.Api\\SugusCam.Api.csproj|solutionrelative:suguscam.api\\commands\\uploadframe\\uploadframecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{665F93FE-3DF2-4687-96FB-F1D4195D2180}|SugusCam.Api\\SugusCam.Api.csproj|c:\\users\\paula\\desktop\\raspy-projects\\suguscam.api\\commands\\uploadframe\\uploadframecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{665F93FE-3DF2-4687-96FB-F1D4195D2180}|SugusCam.Api\\SugusCam.Api.csproj|solutionrelative:suguscam.api\\commands\\uploadframe\\uploadframecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{665F93FE-3DF2-4687-96FB-F1D4195D2180}|SugusCam.Api\\SugusCam.Api.csproj|c:\\users\\paula\\desktop\\raspy-projects\\suguscam.api\\storage\\framestore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{665F93FE-3DF2-4687-96FB-F1D4195D2180}|SugusCam.Api\\SugusCam.Api.csproj|solutionrelative:suguscam.api\\storage\\framestore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{665F93FE-3DF2-4687-96FB-F1D4195D2180}|SugusCam.Api\\SugusCam.Api.csproj|c:\\users\\paula\\desktop\\raspy-projects\\suguscam.api\\queries\\getlatestframe\\getlatestframequery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{665F93FE-3DF2-4687-96FB-F1D4195D2180}|SugusCam.Api\\SugusCam.Api.csproj|solutionrelative:suguscam.api\\queries\\getlatestframe\\getlatestframequery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\paula\\Desktop\\raspy-projects\\SugusCam.Web\\Program.cs",
+              "RelativeDocumentMoniker": "SugusCam.Web\\Program.cs",
+              "ToolTip": "C:\\Users\\paula\\Desktop\\raspy-projects\\SugusCam.Web\\Program.cs",
+              "RelativeToolTip": "SugusCam.Web\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T21:55:33.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\Users\\paula\\Desktop\\raspy-projects\\SugusCam.Web\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "SugusCam.Web\\wwwroot\\index.html",
+              "ToolTip": "C:\\Users\\paula\\Desktop\\raspy-projects\\SugusCam.Web\\wwwroot\\index.html",
+              "RelativeToolTip": "SugusCam.Web\\wwwroot\\index.html",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-11-23T21:55:08.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SugusCam.Web.csproj",
+              "DocumentMoniker": "C:\\Users\\paula\\Desktop\\raspy-projects\\SugusCam.Web\\SugusCam.Web.csproj",
+              "RelativeDocumentMoniker": "SugusCam.Web\\SugusCam.Web.csproj",
+              "ToolTip": "C:\\Users\\paula\\Desktop\\raspy-projects\\SugusCam.Web\\SugusCam.Web.csproj",
+              "RelativeToolTip": "SugusCam.Web\\SugusCam.Web.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-23T21:56:25.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SugusCamController.cs",
+              "DocumentMoniker": "C:\\Users\\paula\\Desktop\\raspy-projects\\SugusCam.Api\\Controllers\\SugusCamController.cs",
+              "RelativeDocumentMoniker": "SugusCam.Api\\Controllers\\SugusCamController.cs",
+              "ToolTip": "C:\\Users\\paula\\Desktop\\raspy-projects\\SugusCam.Api\\Controllers\\SugusCamController.cs",
+              "RelativeToolTip": "SugusCam.Api\\Controllers\\SugusCamController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T21:43:29.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FrameStore.cs",
+              "DocumentMoniker": "C:\\Users\\paula\\Desktop\\raspy-projects\\SugusCam.Api\\Storage\\FrameStore.cs",
+              "RelativeDocumentMoniker": "SugusCam.Api\\Storage\\FrameStore.cs",
+              "ToolTip": "C:\\Users\\paula\\Desktop\\raspy-projects\\SugusCam.Api\\Storage\\FrameStore.cs",
+              "RelativeToolTip": "SugusCam.Api\\Storage\\FrameStore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T21:17:23.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GetLatestQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\paula\\Desktop\\raspy-projects\\SugusCam.Api\\Queries\\GetLatestFrame\\GetLatestQueryHandler.cs",
+              "RelativeDocumentMoniker": "SugusCam.Api\\Queries\\GetLatestFrame\\GetLatestQueryHandler.cs",
+              "ToolTip": "C:\\Users\\paula\\Desktop\\raspy-projects\\SugusCam.Api\\Queries\\GetLatestFrame\\GetLatestQueryHandler.cs",
+              "RelativeToolTip": "SugusCam.Api\\Queries\\GetLatestFrame\\GetLatestQueryHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T21:16:35.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GetLatestFrameQuery.cs",
+              "DocumentMoniker": "C:\\Users\\paula\\Desktop\\raspy-projects\\SugusCam.Api\\Queries\\GetLatestFrame\\GetLatestFrameQuery.cs",
+              "RelativeDocumentMoniker": "SugusCam.Api\\Queries\\GetLatestFrame\\GetLatestFrameQuery.cs",
+              "ToolTip": "C:\\Users\\paula\\Desktop\\raspy-projects\\SugusCam.Api\\Queries\\GetLatestFrame\\GetLatestFrameQuery.cs",
+              "RelativeToolTip": "SugusCam.Api\\Queries\\GetLatestFrame\\GetLatestFrameQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T21:16:20.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UploadFrameCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\paula\\Desktop\\raspy-projects\\SugusCam.Api\\Commands\\UploadFrame\\UploadFrameCommandHandler.cs",
+              "RelativeDocumentMoniker": "SugusCam.Api\\Commands\\UploadFrame\\UploadFrameCommandHandler.cs",
+              "ToolTip": "C:\\Users\\paula\\Desktop\\raspy-projects\\SugusCam.Api\\Commands\\UploadFrame\\UploadFrameCommandHandler.cs",
+              "RelativeToolTip": "SugusCam.Api\\Commands\\UploadFrame\\UploadFrameCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T21:15:07.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UploadFrameCommand.cs",
+              "DocumentMoniker": "C:\\Users\\paula\\Desktop\\raspy-projects\\SugusCam.Api\\Commands\\UploadFrame\\UploadFrameCommand.cs",
+              "RelativeDocumentMoniker": "SugusCam.Api\\Commands\\UploadFrame\\UploadFrameCommand.cs",
+              "ToolTip": "C:\\Users\\paula\\Desktop\\raspy-projects\\SugusCam.Api\\Commands\\UploadFrame\\UploadFrameCommand.cs",
+              "RelativeToolTip": "SugusCam.Api\\Commands\\UploadFrame\\UploadFrameCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T21:13:52.72Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

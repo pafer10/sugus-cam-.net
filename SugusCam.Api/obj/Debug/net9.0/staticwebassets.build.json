@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "ymCHjL3f6/3h5yAHmtnttXfsq6oWJ03Fz8sM97qaZBA=",
+  "Source": "SugusCam.Api",
+  "BasePath": "_content/SugusCam.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

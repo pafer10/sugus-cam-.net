@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\SugusCam.Web.props" />
+</Project>

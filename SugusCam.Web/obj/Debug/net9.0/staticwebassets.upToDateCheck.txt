@@ -1,0 +1,2 @@
+C:\Users\paula\Desktop\raspy-projects\SugusCam.Web\wwwroot\index.html
+wwwroot\index.html

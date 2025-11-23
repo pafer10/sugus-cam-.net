@@ -1,0 +1,16 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/SugusCam.Web/index.9el1p7z2tm.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\index.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"9el1p7z2tm"},{"Name":"integrity","Value":"sha256-b/hy7WWJKEWQ1OMKDClEqqoR3SfLGy\u002BGPOvUWL1JNuw="},{"Name":"label","Value":"_content/SugusCam.Web/index.html"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"863"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022b/hy7WWJKEWQ1OMKDClEqqoR3SfLGy\u002BGPOvUWL1JNuw=\u0022"},{"Name":"Last-Modified","Value":"Sun, 23 Nov 2025 21:57:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/SugusCam.Web/index.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\index.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-b/hy7WWJKEWQ1OMKDClEqqoR3SfLGy\u002BGPOvUWL1JNuw="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"863"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022b/hy7WWJKEWQ1OMKDClEqqoR3SfLGy\u002BGPOvUWL1JNuw=\u0022"},{"Name":"Last-Modified","Value":"Sun, 23 Nov 2025 21:57:42 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>

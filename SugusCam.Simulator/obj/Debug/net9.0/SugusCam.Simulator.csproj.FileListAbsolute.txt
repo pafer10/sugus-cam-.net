@@ -1,0 +1,15 @@
+C:\Users\paula\Desktop\raspy-projects\SugusCam.Simulator\bin\Debug\net9.0\SugusCam.Simulator.exe
+C:\Users\paula\Desktop\raspy-projects\SugusCam.Simulator\bin\Debug\net9.0\SugusCam.Simulator.deps.json
+C:\Users\paula\Desktop\raspy-projects\SugusCam.Simulator\bin\Debug\net9.0\SugusCam.Simulator.runtimeconfig.json
+C:\Users\paula\Desktop\raspy-projects\SugusCam.Simulator\bin\Debug\net9.0\SugusCam.Simulator.dll
+C:\Users\paula\Desktop\raspy-projects\SugusCam.Simulator\bin\Debug\net9.0\SugusCam.Simulator.pdb
+C:\Users\paula\Desktop\raspy-projects\SugusCam.Simulator\obj\Debug\net9.0\SugusCam.Simulator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\paula\Desktop\raspy-projects\SugusCam.Simulator\obj\Debug\net9.0\SugusCam.Simulator.AssemblyInfoInputs.cache
+C:\Users\paula\Desktop\raspy-projects\SugusCam.Simulator\obj\Debug\net9.0\SugusCam.Simulator.AssemblyInfo.cs
+C:\Users\paula\Desktop\raspy-projects\SugusCam.Simulator\obj\Debug\net9.0\SugusCam.Simulator.csproj.CoreCompileInputs.cache
+C:\Users\paula\Desktop\raspy-projects\SugusCam.Simulator\obj\Debug\net9.0\SugusCam.Simulator.sourcelink.json
+C:\Users\paula\Desktop\raspy-projects\SugusCam.Simulator\obj\Debug\net9.0\SugusCam.Simulator.dll
+C:\Users\paula\Desktop\raspy-projects\SugusCam.Simulator\obj\Debug\net9.0\refint\SugusCam.Simulator.dll
+C:\Users\paula\Desktop\raspy-projects\SugusCam.Simulator\obj\Debug\net9.0\SugusCam.Simulator.pdb
+C:\Users\paula\Desktop\raspy-projects\SugusCam.Simulator\obj\Debug\net9.0\SugusCam.Simulator.genruntimeconfig.cache
+C:\Users\paula\Desktop\raspy-projects\SugusCam.Simulator\obj\Debug\net9.0\ref\SugusCam.Simulator.dll
